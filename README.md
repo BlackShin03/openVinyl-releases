@@ -8,6 +8,28 @@ Player musicale tattile per Android ispirato ai vinili fisici: scaffale 3D inter
 
 ## Changelog & Storico Versioni
 
+## v2.9.2 — Aggiornamenti in-app
+- Controllo automatico degli aggiornamenti da GitHub Releases con cronologia cumulativa delle novità (Major, Minor e Patch).
+- Download diretto e installazione guidata dall'app, con canale opzionale Dev / Beta attivabile nelle Impostazioni.
+- Rispetta completamente la Modalità Offline senza alcuna chiamata di rete indesiderata.
+
+## v2.9.1 — Colori Percettivi OKLab & Backup Blindato
+- Nuovo motore cromatico percettivo (OKLab / OKLCH) per un ordinamento per colore e dorsi 3D molto più fedeli alle copertine.
+- Selettore rapido a 5 swatch estratti nel tab Info di ogni album, con override personalizzato salvato nei backup e ritorno rapido su Automatico.
+- Backup Obsidian blindato: un solo auto-backup al giorno (ultimi 7 giorni conservati), snapshot manuali mai eliminati e protezione automatica anti-svuotamento.
+- Migliorato lo zoom full-screen della copertina anche dallo Scaffale 3D in orizzontale.
+
+## v2.9.0 — Ordinamento Avanzato, Zoom Copertine & Export Obsidian
+- Ordinamento avanzato indipendente per Artisti e Generi (Alfabetico, Numero di album, Più ascoltati, Media voti, Ascoltati di recente) con sottotitoli dinamici.
+- Ordinamento collezione per Colore dominante in 2D e Scaffale 3D, barra indice rapida scrollabile e fix del micro-flash durante la rotazione 3D.
+- Esportazione di note, voti e tracklist in veri file Markdown (.md) pronti per Obsidian e apertura copertina full-screen con pinch-to-zoom.
+- Nuova schermata dedicata per sincronizzare i testi, fix dell'equalizzatore locale, auto-aggancio a Spotify già in riproduzione e pulizia immediata della notifica locale.
+
+## v2.8.0 — Scala Voti /10, Mood & Statistiche Offline
+- Nuova scala voti in decimi con mezzi voti (0.5 → 10.0) e ghiera a vinile dedicata per album e singoli brani.
+- Tag Mood liberi sugli album con filtri in collezione e Mix automatici per atmosfera.
+- Diario completo degli ascolti con switch Album / Brani e pagina Statistiche & "Wrapped" personale 100% offline.
+
 ## v2.7.2 — Rifinitura Scaffale 3D & Performance
 - Corretta la centratura perfetta del vinile attivo nello Scaffale 3D orizzontale.
 - Migliorata la fluidità generale di navigazione e ricerca.
