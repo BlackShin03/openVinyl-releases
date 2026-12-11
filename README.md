@@ -1,2 +1,64 @@
-# openVinyl-releases
-Official APK releases and changelog for OpenVinyl — a tactile, vinyl-inspired music player for Android (local audio &amp; streaming).
+# OpenVinyl — Releases
+
+Player musicale tattile per Android ispirato ai vinili fisici: scaffale 3D interattivo, libreria locale ad alta qualità, streaming integrato, testi sincronizzati e statistiche personali offline.
+
+> **Nota per gli aggiornamenti:** questo repository pubblico ospita esclusivamente il changelog ufficiale e i pacchetti APK firmati. Per installare o aggiornare manualmente, scarica l'APK dalla sezione [**Releases**](../../releases/latest).
+
+---
+
+## Changelog & Storico Versioni
+
+## v2.7.2 — Rifinitura Scaffale 3D & Performance
+- Corretta la centratura perfetta del vinile attivo nello Scaffale 3D orizzontale.
+- Migliorata la fluidità generale di navigazione e ricerca.
+
+## v2.7.1 — Fluidità 120Hz & Scaffale Magnetico
+- Risolti i rallentamenti durante la digitazione nella ricerca e dopo la sincronizzazione Spotify.
+- Aggiunta la "calamita" fisica sui divisori nello Scaffale 3D quando le etichette diventano orizzontali.
+- Migliorata la leggibilità dei testi colorati anche in tema chiaro (Warm Paper).
+- Sistemato il riordino drag-and-drop nella coda locale e il layout dell'equalizzatore.
+
+## v2.7.0 — Audiofilia & Voti ai Brani
+- Aggiunto ReplayGain (Album / Traccia), riproduzione Gapless sui file locali e Sleep Timer con fade-out (inclusa chiusura a fine brano o fine album).
+- Introdotto il voto a mezze stelle per i singoli brani e il mix automatico "Le tue migliori".
+- Inserito il ripristino automatico dell'ultima sessione locale ("Riprendi da dove eri").
+- Aggiunto Equalizzatore integrato e riposizionati i controlli dello Scaffale 3D ai 4 angoli.
+
+## v2.6.0 — Mix Intelligenti & Schede Mosaico
+- Nuovo layout a schede con copertine a mosaico 2×2 per Mix, Playlist e Cartelle.
+- Aggiunti i brani Top 25–30 per artista, i Daily Mix affini, il Mix del momento e la Radio da artista.
+- Migliorata la precisione del riconoscimento automatico dei generi musicali.
+
+## v2.5.0 — Statistiche di Ascolto & Mix Automatici
+- Introdotto il tracciamento locale degli ascolti e la sezione Brani principali nella Pagina Artista.
+- Aggiunti i primi mix automatici ("Essenziali" per artista e "Mix per te" in Home).
+
+## v2.4.0 — Ricerca Unificata & Brani Singoli
+- Nuova ricerca a due schede (Libreria e Spotify) con avvio diretto e swipe per mettere in coda i brani.
+- Scorrimento orizzontale continuo tra album adiacenti nella scheda Dettaglio.
+- Divisori rotanti nello Scaffale 3D e sincronizzazione bidirezionale nella rimozione degli album.
+
+## v2.3.0 — Pagine Genere & Ordinamento Avanzato
+- Introdotta la Pagina Genere dedicata con banner sfumato, artisti collegati e Scaffale 3D filtrato.
+- Aggiunto ordinamento crescente/decrescente e nuovo pannello filtri scalabile per decadi e artisti.
+- Stop immediato della riproduzione locale alla chiusura dell'app dai recenti.
+
+## v2.2.0 — Testi Sincronizzati & Modalità Offline
+- Testi sincronizzati riga per riga (da file `.lrc` locali e LRCLIB) con anteprima live nel Player, tap-to-seek e tinta dinamica dalla copertina.
+- Introdotta la "Modalità Completamente Offline" per azzerare qualsiasi traffico di rete esterno.
+- Ritratti artista unificati tra Home e Pagina Artista.
+
+## v2.1.0 — Scaffale Unificato & Pagina Artista
+- Nuova modalità Unificata per fondere su un unico scaffale album locali e album Spotify senza doppioni.
+- Aggiunta la Pagina Artista dedicata con discografia completa e Scaffale 3D filtrato.
+- Risoluzione automatica dei generi musicali e modifica manuale nelle info album.
+
+## v2.0.0 — Integrazione Spotify & Backup Multipli
+- Collegamento account Spotify (OAuth PKCE) con controllo riproduzione, gestione playlist, Cuore e selettore dispositivi Connect.
+- Rilevamento automatico della cartella `Music/OpenVinyl` e rotazione automatica degli ultimi 10 backup JSON.
+
+## v1.1.0 — Tema Chiaro "Warm Paper"
+- Aggiunta la modalità chiara in tono carta calda, affiancata al nero AMOLED e al tema di sistema.
+
+## v1.0.0 — Prima Release
+- Rullo 3D verticale, Scaffale 3D orizzontale con pinch-to-spread e giroscopio, vinile interattivo da estrarre per riprodurre e Mini-Player con transizione fluida verso il Player.
