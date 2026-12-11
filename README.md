@@ -8,6 +8,12 @@ Player musicale tattile per Android ispirato ai vinili fisici: scaffale 3D inter
 
 ## Changelog & Storico Versioni
 
+## v2.10.0 — Impostazioni Plastic, Statistiche Wrapped & Multi-Genere
+- Restyling completo delle Impostazioni in stile Plastic a 2 livelli con controlli rapidi.
+- Nuova 4a tab Statistiche con Panoramica, Wrapped scorrevole e Diario con Heatmap calendario.
+- Equalizzatore contestuale integrato direttamente nel Player per i brani locali.
+- Supporto Multi-genere sugli album e lettura anno originale (ORIGINALYEAR) dai file locali.
+
 ## v2.9.2 — Aggiornamenti in-app
 - Controllo automatico degli aggiornamenti da GitHub Releases con cronologia cumulativa delle novità (Major, Minor e Patch).
 - Download diretto e installazione guidata dall'app, con canale opzionale Dev / Beta attivabile nelle Impostazioni.
