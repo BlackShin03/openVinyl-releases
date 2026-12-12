@@ -8,6 +8,12 @@ Player musicale tattile per Android ispirato ai vinili fisici: scaffale 3D inter
 
 ## Changelog & Storico Versioni
 
+## v2.11.0 — Colori Personalizzati, Autoplay Locale & Per Te
+- Nuovo Custom Color Picker mobile-first (2D + Hue + campioni copertina + #HEX con copia) per vinili e bordi cover.
+- Autoplay simile gapless per la libreria locale con toggle dedicato in Coda e Impostazioni.
+- Nuova sezione Per te compatta in Home con Brani al volo stile radio e Album consigliati.
+- Motore multi-genere v2 non distruttivo con barra di progresso nel ricalcolo.
+
 ## v2.10.0 — Impostazioni Plastic, Statistiche Wrapped & Multi-Genere
 - Restyling completo delle Impostazioni in stile Plastic a 2 livelli con controlli rapidi.
 - Nuova 4a tab Statistiche con Panoramica, Wrapped scorrevole e Diario con Heatmap calendario.
