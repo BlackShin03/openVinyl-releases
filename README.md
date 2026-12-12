@@ -8,6 +8,12 @@ Player musicale tattile per Android ispirato ai vinili fisici: scaffale 3D inter
 
 ## Changelog & Storico Versioni
 
+## v3.0.0 — OpenVinyl Ovunque
+- Widget Home Screen in stile Plastic con vinile colorato OKLab, sfumatura ambientale e feedback Ripple sui controlli
+- Supporto nativo Android Auto tramite Media3 con tab Recenti, Album, Artisti e Generi, copertine offline e ricerca vocale locale
+- Avvio Home ottimizzato senza flash di libreria vuota né salti di layout, con allineamento stabile di Album per te
+- Nuovo Wrapped editoriale a scorrimento verticale con sfondo dinamico dalle copertine e condivisione nativa
+
 ## v2.11.0 — Colori Personalizzati, Autoplay Locale & Per Te
 - Nuovo Custom Color Picker mobile-first (2D + Hue + campioni copertina + #HEX con copia) per vinili e bordi cover.
 - Autoplay simile gapless per la libreria locale con toggle dedicato in Coda e Impostazioni.
