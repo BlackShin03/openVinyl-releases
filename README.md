@@ -8,6 +8,11 @@ Player musicale tattile per Android ispirato ai vinili fisici: scaffale 3D inter
 
 ## Changelog & Storico Versioni
 
+## v3.0.1 — Wrapped a Storie & Share PNG
+- Nuovo Wrapped a 6 storie orizzontali con sfondo mesh dinamico, barra di avanzamento e legenda delle fasce orarie.
+- Condivisione del Wrapped come immagine PNG 1080x1920 pronta per storie e chat.
+- Corrette proporzioni del vinile, contrasto dei titoli e gestione memoria delle copertine condivise.
+
 ## v3.0.0 — OpenVinyl Ovunque
 - Widget Home Screen in stile Plastic con vinile colorato OKLab, sfumatura ambientale e feedback Ripple sui controlli
 - Supporto nativo Android Auto tramite Media3 con tab Recenti, Album, Artisti e Generi, copertine offline e ricerca vocale locale
