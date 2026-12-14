@@ -8,6 +8,13 @@ Player musicale tattile per Android ispirato ai vinili fisici: scaffale 3D inter
 
 ## Changelog & Storico Versioni
 
+## v4.0.0 — YouTube Music & Motore Unico Media3
+- Nuovo motore streaming YouTube Music integrato nativamente in Media3 con buffer automatico da 256 MB (zero login Google, zero pubblicita, zero rate-limit).
+- Scaffale, coda drag-and-drop e playlist 100% ibridi: mescola liberamente file locali e brani YouTube Music con Equalizzatore, ReplayGain, Sleep Timer, Testi sincronizzati e Widget.
+- Radio Continua online (/next), Home Per te arricchita, Android Auto esteso agli album e playlist online.
+- Migrazione automatica dei vecchi album verso YouTube Music e importazione playlist da link YouTube Music, link pubblico Spotify o CSV Exportify.
+- Rilevamento automatico anno di prima uscita originale via MusicBrainz e cold start ultra-rapido.
+
 ## v3.0.1 — Wrapped a Storie & Share PNG
 - Nuovo Wrapped a 6 storie orizzontali con sfondo mesh dinamico, barra di avanzamento e legenda delle fasce orarie.
 - Condivisione del Wrapped come immagine PNG 1080x1920 pronta per storie e chat.
