@@ -8,6 +8,13 @@ Player musicale tattile per Android ispirato ai vinili fisici: scaffale 3D inter
 
 ## Changelog & Storico Versioni
 
+## v5.0.0 — OpenVinyl 5.0 — Nuovo Design & Identità
+- Nuova architettura grafica a due piani fissi con Barra di Contesto LED e vetro satinato su Dark AMOLED e Warm Paper.
+- Nuova Home modulare a widget quadrati personalizzabili con Drag & Drop e resize elastico.
+- Sistema procedurale Aure & Sfere per Generi, Mix, Playlist, Mi piace e Calendario mensile della Cronologia.
+- Nuove schermate Ricerca, Libreria a contatori, Pagina Artista/Genere, Dettaglio Album/Playlist/Mix, Impostazioni a due livelli e Righello Voti.
+- Mischia coda reale in Mix, miglioramenti playback YouTube Music, ascolti globali e backup/Android Auto preservati.
+
 ## v4.0.0 — YouTube Music & Motore Unico Media3
 - Nuovo motore streaming YouTube Music integrato nativamente in Media3 con buffer automatico da 256 MB (zero login Google, zero pubblicita, zero rate-limit).
 - Scaffale, coda drag-and-drop e playlist 100% ibridi: mescola liberamente file locali e brani YouTube Music con Equalizzatore, ReplayGain, Sleep Timer, Testi sincronizzati e Widget.
