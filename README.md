@@ -8,6 +8,13 @@ Player musicale tattile per Android ispirato ai vinili fisici: scaffale 3D inter
 
 ## Changelog & Storico Versioni
 
+## v5.0.1 — Hotfix Navigazione, Playlist & Pagina Album
+- Impedito il ritorno alla UI v4.0 premendo Indietro dalla Home
+- Risolti i duplicati nelle playlist con feedback istantaneo e azione Svuota playlist
+- Player e Pagina Album rifiniti: Artista/Album su riga singola, Scarica in top bar e icone uniformate
+- Preview dei singoli brani consigliati in playlist senza Autoplay e back stack Album/Artista sistemato
+- Rimosso il cuoricino duplicato in Libreria e aggiunto download/rimozione per singolo brano
+
 ## v5.0.0 — OpenVinyl 5.0 — Nuovo Design & Identità
 - Nuova architettura grafica a due piani fissi con Barra di Contesto LED e vetro satinato su Dark AMOLED e Warm Paper.
 - Nuova Home modulare a widget quadrati personalizzabili con Drag & Drop e resize elastico.
