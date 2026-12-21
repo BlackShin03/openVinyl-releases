@@ -8,6 +8,11 @@ Player musicale tattile per Android ispirato ai vinili fisici: scaffale 3D inter
 
 ## Changelog & Storico Versioni
 
+## v5.0.4 — Resilienza Streaming YTM, Fix Concorrenza Playlist & Apertura Album
+- Catena streaming YouTube Music multi-tier con profilo ANDROID_VR 1.61.48, propagazione esatta User-Agent e probe anti-403
+- Eliminato il flash della schermata sottostante all'apertura di album online non salvati
+- Risolte race condition TOCTOU e duplicati intra-batch nell'aggiunta di brani alle playlist (con nuova suite di stress test)
+
 ## v5.0.3 — Performance 120Hz & Batteria, ReplayGain, Wear OS 2 Pagine & Drag Coda
 - Audit e ottimizzazioni 120Hz e batteria: stop polling e FFT a schermo spento, shader AGSL per-nodo, zero I/O sul Main Thread
 - Audit e fix end-to-end ReplayGain (FLAC, MP3 RVA2/TXXX, Ogg/Opus, M4A, reset su YTM e Sleep Timer)
