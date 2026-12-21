@@ -8,6 +8,15 @@ Player musicale tattile per Android ispirato ai vinili fisici: scaffale 3D inter
 
 ## Changelog & Storico Versioni
 
+## v5.0.2 — Offline Visibile, Download Sequenziali, Gestore Download & Backend YTM
+- Modalita offline: brani YT non scaricati visibili ma oscurati e saltati al play
+- Coda download sequenziale FIFO con stato parziale onesto, rimozione parziale e pulizia su rimozione scaffale
+- Nuovo Gestore download in Impostazioni con coda attiva, falliti e spazio in MB
+- Backend YTM irrobustito: chiavi cache v2 per codec/itag, fix re-buffering e caricamento discografia artista
+- Ricerca rifinita, tap singolo in playlist online e click Album dal Player per brani da ricerca
+- Shuffle/Repeat sincronizzati su notifica, Android Auto e Wear OS, piu fallback copertine locali da YTM
+- Nuovo widget Home Ultimi brani, soglia Ultimi dischi, stop flash v4.0 e aggiornamenti v5.0 (disattivati su Debug)
+
 ## v5.0.1 — Hotfix Navigazione, Playlist & Pagina Album
 - Impedito il ritorno alla UI v4.0 premendo Indietro dalla Home
 - Risolti i duplicati nelle playlist con feedback istantaneo e azione Svuota playlist
