@@ -8,6 +8,16 @@ Player musicale tattile per Android ispirato ai vinili fisici: scaffale 3D inter
 
 ## Changelog & Storico Versioni
 
+## v5.0.3 — Performance 120Hz & Batteria, ReplayGain, Wear OS 2 Pagine & Drag Coda
+- Audit e ottimizzazioni 120Hz e batteria: stop polling e FFT a schermo spento, shader AGSL per-nodo, zero I/O sul Main Thread
+- Audit e fix end-to-end ReplayGain (FLAC, MP3 RVA2/TXXX, Ogg/Opus, M4A, reset su YTM e Sleep Timer)
+- Drag & Drop Coda e Playlist riscritto con Reorderable (fluido, auto-scroll ai bordi e zero salti al rilascio)
+- App Wear OS rifatta a 2 pagine (Riproduzione con overlay Coda + Libreria a 4 categorie), corona volume corretta e fix lag + ProfileInstaller
+- Android Auto allineato alla modalita offline e Widget Launcher multi-taglia aggiornato
+- Ultimi dischi solo da avvio diretto album, icona locali e MB nelle playlist ibride, barra download aggiornamenti
+- Condividi verso OpenVinyl (Spotify, YouTube, Shazam, testo), esportazione testuale libreria/playlist e importazione playlist da testo
+- Toggle Spettro LED spostato nelle Impostazioni e interruttore Equalizzatore ripulito nell'overlay Audio
+
 ## v5.0.2 — Offline Visibile, Download Sequenziali, Gestore Download & Backend YTM
 - Modalita offline: brani YT non scaricati visibili ma oscurati e saltati al play
 - Coda download sequenziale FIFO con stato parziale onesto, rimozione parziale e pulizia su rimozione scaffale
