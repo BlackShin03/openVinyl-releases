@@ -8,6 +8,13 @@ Player musicale tattile per Android ispirato ai vinili fisici: scaffale 3D inter
 
 ## Changelog & Storico Versioni
 
+## v5.0.5 — Nuove Aure Playlist, QR Code Multi-Parte & Morphing Player
+- Nuove aure procedurali OKLCH per le playlist derivate dai colori e generi reali dei brani, con 5 forme distinte (inclusi Orizzonte, Eclissi e Doppia Scia)
+- Nuova azione Rigenera aura nelle playlist sincronizzata tra Libreria, Dettaglio e Accesso Rapido
+- Condivisione e importazione playlist tramite QR Code multi-parte OVP1 senza permesso fotocamera
+- Animazione morphing geometrica a 120Hz Spinner <-> Play <-> Pausa sul pad del Player
+- Timeout probe anti-403 ottimizzato a 2.5s per fail-fast pulito sui brani bloccati
+
 ## v5.0.4 — Resilienza Streaming YTM, Fix Concorrenza Playlist & Apertura Album
 - Catena streaming YouTube Music multi-tier con profilo ANDROID_VR 1.61.48, propagazione esatta User-Agent e probe anti-403
 - Eliminato il flash della schermata sottostante all'apertura di album online non salvati
