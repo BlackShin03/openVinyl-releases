@@ -8,6 +8,14 @@ Player musicale tattile per Android ispirato ai vinili fisici: scaffale 3D inter
 
 ## Changelog & Storico Versioni
 
+## v5.0.6 — Trasmissione Wi-Fi DLNA, Scanner QR Continuo, Coda Download & Fix Crash Testi
+- Trasmissione audio Wi-Fi LAN nativa UPnP/DLNA per Denon AVR-X2600H (file locali lossless, bypass Opus -> M4A proxy, chunk anti-throttle, Range on-demand e permesso Android 17/18 ACCESS_LOCAL_NETWORK)
+- Scanner QR continuo multi-parte con CameraX e ML Kit (permesso fotocamera solo contestuale)
+- Coda download interattiva con drag & drop, rimozione singoli brani e accesso rapido da Home e pillola attiva
+- Vinili trasparenti traslucidi, aure playlist guidate dai generi reali e Modalita modifica ordine/rimozione nelle playlist
+- Selettore cache streaming (256 MB / 512 MB / 1 GB, default 512 MB), peso libreria locale in sola lettura, link GitHub, card benvenuto e tasto Condividi per brani e album
+- Risolto crash P0 ArrayIndexOutOfBoundsException nei testi sincronizzati al rientro in foreground e back zero-flash al Player Espanso
+
 ## v5.0.5 — Nuove Aure Playlist, QR Code Multi-Parte & Morphing Player
 - Nuove aure procedurali OKLCH per le playlist derivate dai colori e generi reali dei brani, con 5 forme distinte (inclusi Orizzonte, Eclissi e Doppia Scia)
 - Nuova azione Rigenera aura nelle playlist sincronizzata tra Libreria, Dettaglio e Accesso Rapido
