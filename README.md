@@ -8,6 +8,13 @@ Player musicale tattile per Android ispirato ai vinili fisici: scaffale 3D inter
 
 ## Changelog & Storico Versioni
 
+## v5.0.7 — Versioni Alternative, Esplora Generi, Aggiungi da Testo & Guida Rapida
+- Nuova azione Cerca versioni alternative (live, tour, remastered, acustiche) con preview senza Autoplay e sostituzione in-place in Playlist e Coda
+- Nuova azione Aggiungi da testo dentro le playlist esistenti con deduplica automatica
+- Esplora 10 dischi essenziali per genere accessibile da Ricerca e dalla schermata di benvenuto
+- Nuova Guida rapida a 5 schede con apertura automatica solo al primo avvio per nuovi utenti
+- Fine-tuning classificazione generi (cantautorato italiano, Pop/R&B, Lo-Fi) preservando sempre i generi personalizzati
+
 ## v5.0.6 — Trasmissione Wi-Fi DLNA, Scanner QR Continuo, Coda Download & Fix Crash Testi
 - Trasmissione audio Wi-Fi LAN nativa UPnP/DLNA per Denon AVR-X2600H (file locali lossless, bypass Opus -> M4A proxy, chunk anti-throttle, Range on-demand e permesso Android 17/18 ACCESS_LOCAL_NETWORK)
 - Scanner QR continuo multi-parte con CameraX e ML Kit (permesso fotocamera solo contestuale)
