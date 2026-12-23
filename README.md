@@ -8,6 +8,12 @@ Player musicale tattile per Android ispirato ai vinili fisici: scaffale 3D inter
 
 ## Changelog & Storico Versioni
 
+## v5.0.8 — Menu Compatti, Da Ascoltare, Ricerca Playlist & DLNA Media3
+- Menu azioni e long-press v5.0 compattati e uniformati con card 50/50 e icone univoche
+- Nuova scheda Da ascoltare (quarantena per dischi e brani) con import da testo ALBUM:/BRANO:, preview e flusso Tieni/Scarta
+- Nuova barra di ricerca live inline dentro le playlist (full-width sotto ai pulsanti azione)
+- Trasmissione Wi-Fi DLNA integrata con Media3: notifica attiva con barra live, volume da tasti fisici del telefono, riproduzione continua in background e fix blocco buffering su scrub Denon
+
 ## v5.0.7 — Versioni Alternative, Esplora Generi, Aggiungi da Testo & Guida Rapida
 - Nuova azione Cerca versioni alternative (live, tour, remastered, acustiche) con preview senza Autoplay e sostituzione in-place in Playlist e Coda
 - Nuova azione Aggiungi da testo dentro le playlist esistenti con deduplica automatica
